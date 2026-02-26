@@ -1,4 +1,4 @@
-![headImage](/assets/headImage.jpeg){: height="150"}
+![Panoramic view of mossy rocks with water trickling down](/assets/headImage.jpeg){: height="150"}
 
 # About
 I am a quantitative scientist and economist with research focused on two main areas related to ecosystems (the biochemical cycles from which all organisms emerge). First, I try to improve our answers to the questions of how ecosystems work, how they are changing, and how we could tell.  Secondly, I study how human institutions and the macroeconomy govern ecosystem outcomes, and how biodiversity policy succeeds and fails in acheiving its aims
@@ -9,7 +9,7 @@ I am a former policy adviser at HM Treasury, and former conservation design lead
 
 I am based at the Institute of Zoology, London. I completed my PhD at Imperial College London's Centre for Doctoral Training in Quantitative Methods in Ecology and Evolution.
 
-[CV](/assets/CV.pdf)
+[CV (PDF)](/assets/CV.pdf)
 
 [Google scholar](https://scholar.google.com/citations?hl=en&user=Z4Tl1S4AAAAJ)
 
