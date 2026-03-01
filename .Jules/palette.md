@@ -1,0 +1,3 @@
+## 2025-03-01 - Accessible Links and Images in Markdown
+**Learning:** Images in markdown often default to filenames as alt text, and links to non-HTML documents (like PDFs) frequently lack file type indicators, leading to a poor experience for screen reader users and unexpected downloads.
+**Action:** Ensure all markdown images use descriptive alt text that conveys their content or function, and explicitly append the file type (e.g., `(PDF)`) to text for links pointing to non-HTML resources.
