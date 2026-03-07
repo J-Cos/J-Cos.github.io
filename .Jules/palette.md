@@ -1,0 +1,3 @@
+## 2024-05-18 - Improve Image Alt Text and Link Accessibility
+**Learning:** For a clean UX and maximum accessibility, it's important to use descriptive alt texts for images instead of uninformative filenames (e.g., using "Portrait of Jake Williams" instead of "headImage"). Additionally, explicitly stating the file type when linking to non-HTML documents (like appending `(PDF)` to PDF links) avoids surprising users with unexpected file downloads or new application behaviors, enhancing predictability and trust.
+**Action:** Always ensure image `alt` attributes convey meaningful content. Always append file type indicators such as `(PDF)` or `(Word)` to links leading to non-HTML documents.
