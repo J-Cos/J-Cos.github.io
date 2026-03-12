@@ -1,0 +1,3 @@
+## 2025-01-20 - Markdown Accessibility and Clarity Improvements
+**Learning:** Found instances where images in markdown were using filenames for alt text (e.g., `headImage`), which is not helpful for screen reader users. Also observed that links directly downloading PDFs (`CV`, `making space for rewilding`) lacked visual indicators of the file type, which can lead to unexpected downloads and poor user experience.
+**Action:** Replace filename alt text with descriptive summaries (e.g., `Headshot of Jake Williams`). Always append explicit file type indicators like `(PDF)` to links that point directly to non-HTML documents.
