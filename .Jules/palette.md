@@ -1,0 +1,3 @@
+## 2026-03-31 - Explicit file type indicators in non-HTML links and descriptive alt text
+**Learning:** For accessibility and setting accurate user expectations, links pointing to non-HTML documents (like PDFs) require explicit file type indicators in the link text (e.g., `[CV (PDF)]`). Furthermore, descriptive alt text for images must convey content rather than default to filenames (e.g. `headImage` -> `Jake Williams headshot`).
+**Action:** Always verify that links to non-standard document types include explicit file type indicators in the link text to improve accessibility, and ensure all images in Markdown use descriptive alt text instead of filenames.
