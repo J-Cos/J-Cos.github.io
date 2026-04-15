@@ -1,0 +1,3 @@
+## 2024-05-24 - Descriptive Alt Text and File Type Indicators
+**Learning:** Ambiguous links (like just 'CV') to non-HTML documents (like PDFs) can be confusing, especially for users relying on screen readers or those with limited bandwidth who might not expect a file download. Using filenames as alt text provides no semantic value.
+**Action:** Always include explicit file type indicators (e.g., '[CV (PDF)]') for links to non-HTML documents. Ensure all images in Markdown have descriptive alt text that conveys their content or function.
