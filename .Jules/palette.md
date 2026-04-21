@@ -1,0 +1,3 @@
+## 2024-05-24 - Markdown Accessibility and UX
+**Learning:** Images in Markdown must use descriptive alt text that conveys the image content or function, avoiding filenames (e.g., 'headImage'). Links to non-HTML documents (e.g., PDFs) must include explicit file type indicators (e.g., `[CV (PDF)]`) to inform users before they click.
+**Action:** Always provide descriptive alt text for images and append explicit file type indicators to links pointing to non-HTML documents.
