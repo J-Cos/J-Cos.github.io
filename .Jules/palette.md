@@ -1,0 +1,3 @@
+## 2024-05-14 - Informative Link Destinations and Image Alt Texts
+**Learning:** Users with screen readers benefit greatly from descriptive alt text rather than filenames (e.g., "headImage"). Also, it's a good accessibility pattern to explicitly mark non-HTML links with their format (e.g., "(PDF)") so users know what to expect before downloading.
+**Action:** Always provide descriptive alt text for images, and append file types to non-HTML links like PDFs.
